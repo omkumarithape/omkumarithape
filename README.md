@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Omkumar Ithape 👋
 
-<!--
-**omkumarithape/omkumarithape** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | BE ENTC Student
 
-Here are some ideas to get you started:
+I'm currently pursuing Bachelor of Engineering in Electronics and Telecommunication Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software development and building practical applications through programming.
+
+### 💻 Technical Skills
+- Programming: Java, JavaScript
+- Frontend: HTML, CSS, React.js
+- Backend:Spring Framework, Spring Boot
+- Database: MYSQL
+- Tools: Git, GitHub,Postman, VS Code
+
+### 🚀 My Projects
+- Recipe App
+- RentRide – Vehicle Rental Platform
+- Hospital Management System
+- AgriNetwork Internship Project
+
+### 🎯 Career Goals
+- Improve my software development skills.
+- Build real-world projects.
+- Learn new technologies.
+- Contribute to collaborative projects.
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/omkumar-ithape/
+- GitHub: https://github.com/omkumarithape
+- Email: omkumar.ithape.dev@gmail.com
